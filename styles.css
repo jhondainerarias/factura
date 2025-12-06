@@ -1,0 +1,85 @@
+/* ---- GENERAL ---- */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #69a1f5;
+}
+
+h1, {
+    color: #f13b04;
+}
+h2, h3  {
+    
+    color: #024714;
+}
+h4, h5 h6 {
+    color: #f13b04;
+}
+/* ---- INPUTS ---- */
+
+.input {
+    @apply border border-gray-300 rounded-lg px-3 py-2 w-full
+           focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none;
+}
+
+/* ---- CARD PRINCIPAL ---- */
+
+#app {
+    border-radius: 16px;
+    background: #ffffff;
+    padding: 32px;
+    box-shadow: 0px 10px 40px rgba(0,0,0,0.08);
+}
+
+/* ---- TABLA ---- */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 15px;
+}
+
+thead tr {
+    background: #e5e7eb;
+    font-weight: 600;
+}
+
+td, th {
+    padding: 10px 8px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* ---- BOTONES ---- */
+
+button {
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+button:active {
+    transform: scale(.97);
+}
+
+.bg-blue-600:hover { background-color: #2563eb !important; }
+.bg-green-600:hover { background-color: #059669 !important; }
+.bg-gray-300:hover { background-color: #d1d5db !important; }
+
+/* ---- MODAL ---- */
+
+#modalPago {
+    backdrop-filter: blur(2px);
+}
+
+#modalPago div {
+    border-radius: 14px;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ---- FACTURA (vista normal oculta) ---- */
+
+#factura {
+    display: none;
+}
